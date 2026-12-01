@@ -14,9 +14,10 @@
 		<PackageProjectUrl>https://github.com/Analogy-LogViewer/Analogy.LogViewer.gRPC</PackageProjectUrl>
 		<NeutralLanguage>en-US</NeutralLanguage>
 		<TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+	</PropertyGroup>
+	<PropertyGroup Condition=" '$(TargetFramework)' == 'net11.0' or '$(TargetFramework)' == 'net10.0' ">
 		<IsAotCompatible>true</IsAotCompatible>
 	</PropertyGroup>
-
 	<ItemGroup Condition=" '$(TargetFramework)' == 'net48'">
 		<Compile Remove="Protos\**" />
 		<EmbeddedResource Remove="Protos\**" />
