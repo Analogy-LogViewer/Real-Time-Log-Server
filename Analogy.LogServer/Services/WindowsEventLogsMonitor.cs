@@ -64,7 +64,7 @@ namespace Analogy.LogServer.Services
                         // set event handler
                         eventLog.EntryWritten += (apps, arg) =>
                         {
-                            if (LogLevel(arg.Entry.EntryType) >= Configuration.WindowsEventLogsConfiguration.MinimumLogLevel)
+                            if (arg.Entry is not null && (LogLevel(arg.Entry.EntryType) >= Configuration.WindowsEventLogsConfiguration.MinimumLogLevel))
                             {
                                 AnalogyGRPCLogMessage m = CreateGRPCMessageFromEvent(arg.Entry);
                                 m.Module = logName;

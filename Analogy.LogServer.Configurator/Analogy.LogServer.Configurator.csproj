@@ -2,7 +2,7 @@
 
 	<PropertyGroup>
 		<OutputType>WinExe</OutputType>
-		<TargetFrameworks>net9.0-windows;net8.0-windows</TargetFrameworks>
+		<TargetFrameworks>net11.0-windows;net10.0-windows</TargetFrameworks>
 		<UseWindowsForms>true</UseWindowsForms>
 		<IsPackable>true</IsPackable>
 		<Authors>Lior Banai</Authors>
@@ -10,7 +10,7 @@
 		<RepositoryUrl>https://github.com/Analogy-LogViewer/Real-Time-Log-Server</RepositoryUrl>
 		<PackageProjectUrl>https://github.com/Analogy-LogViewer/Real-Time-Log-Server</PackageProjectUrl>
 		<Version>0.0.3</Version>
-		<Copyright>Lior Banai @ 2020-2024</Copyright>
+		<Copyright>Lior Banai @ 2020-2027</Copyright>
 		<PackageIcon>Analogy.gRPC.service.png</PackageIcon>
 		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
 		<TreatWarningsAsErrors>false</TreatWarningsAsErrors>
