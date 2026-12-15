@@ -2,7 +2,7 @@
 
 	<PropertyGroup>
 		<TargetFramework>net11.0-windows</TargetFramework>
-		<VersionPrefix>10.0.0</VersionPrefix>
+		<VersionPrefix>10.0.2</VersionPrefix>
 		<VersionSuffix></VersionSuffix>
 		<Copyright>Lior Banai 2020-2027</Copyright>
 		<UseWindowsForms>true</UseWindowsForms>
@@ -64,10 +64,6 @@
 	<!-- Analyzers (Roslyn, Meziantou, StyleCop, ...) -->
 	<ItemGroup>
 		<PackageReference Include="Meziantou.Analyzer">
-			<PrivateAssets>all</PrivateAssets>
-			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-		</PackageReference>
-		<PackageReference Include="Microsoft.CodeAnalysis.CSharp.CodeStyle">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
